@@ -1,0 +1,30 @@
+= Getting Started
+
+1. Go to https://github.com/shannah/jdeploy-javafx-starter
+2. Press the "Use this Template" button
++
+image:images/img.png[Use this template]
++
+and select "Create a new repository"
+3. In the "new repository" form, enter a name and description for your project as shown here:
++
+image::images/new-repository-form.png[New repository form]
++
+IMPORTANT: The repository must be "Public" currently, or the workflows for generating native installers will run into problems.
+4. Press the "Create repository form template" button and wait while GitHub generates your repository
++
+image::images/please-wait-while-repo-created.png[Generating your repository...]
+5. Wait about one minute for the jDeploy workflow to generate native app installers.  Then refresh your browser, and you should see "2" tags in the right sidebar:
++
+image::images/releases-sidebar.png[Releases sidebar]
++
+Click on the "2 tags" link, to show the tags have been created.
++
+image::images/tags.png[tags]
+6. Click on the "master" tag:
++
+You should see something like the following:
++
+image::images/master-tag.png[master-tag]
++
+It includes download links for native installers for Mac, Windows, and Linux, as well as a snippet that can be copied and pasted into a terminal window to launch the installer directly.
